@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+button:focus, input:focus, textarea:focus {
+	outline: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+	max-width: 1230px !important;
+}
+
+.oxford_wrapper {
+	padding: 80px 0;
+}
+
+.oxford_wrapper .oxford_head {
+	padding-bottom: 30px;
+}
+
+.oxford_wrapper .oxford_head p {
+    background: rgb(0 33 71 / 23%);
+    display: inline-flex;
+    color: #000000;
+    text-transform: uppercase;
+    height: 35px;
+    padding: 0 20px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.oxford_wrapper .oxford_head h2 {
+    font-size: 50px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.oxford_wrapper .oxford_head h2 span {
+	  color: #002147;
+}
+
+.oxford_wrapper .oxford_item {
+    border-radius: 10px;
+    background: rgb(0 33 71 / 9%);
+    overflow: hidden;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.oxford_wrapper .oxford_item figure {
+    width: 100%;
+    height: 330px;
+    overflow: hidden;
+}
+
+.oxford_wrapper .oxford_item figure img {
+	  width: 100%;
+	  height: 100%;
+	  object-fit: cover;
+	  transition: 0.4s all ease-in-out;
+}
+
+.oxford_wrapper .oxford_item:hover figure img {
+	  transform: scale(1.10);
+}
+
+.oxford_wrapper .oxford_item .oxford_content {
+    padding: 40px 15px 80px 15px;
+    position: relative;
+    text-align: center;
+}
+
+.oxford_wrapper .oxford_item .oxford_content h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.oxford_wrapper .oxford_item .oxford_content h3 a {
+	  color: #002147;
+	  text-decoration: none;
+	  transition: 0.4s all ease-in-out;
+}
+
+.oxford_wrapper .oxford_item .oxford_content h3 a:hover {
+	  opacity: 0.7;
+}
+
+.oxford_wrapper .oxford_item .oxford_content p {
+    font-size: 15px;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.oxford_wrapper .oxford_item:hover .oxford_content .oxford_social {
+		bottom: 0;
+    left: 0;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social {
+    background: #002147;
+    position: absolute;
+    bottom: -61%;
+    left: -78%;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    transition: 0.4s all ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social .icon {
+    width: 60px;
+    height: 60px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 20px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social .icon i {
+    transform: rotate(45deg);
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social h4 {
+    font-size: 24px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social ul {
+    margin: 0;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social ul li {
+	  display: inline-block;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social ul li a {
+    margin: 5px 4px 0 4px;
+    color: #ffffff;
+    font-size: 18px;
+    display: inline-block;
+    transition: 0.4s all ease-in-out;
+}
+
+.oxford_wrapper .oxford_item .oxford_content .oxford_social ul li a:hover {
+	  opacity: 0.7;
+}
